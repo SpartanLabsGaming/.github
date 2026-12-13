@@ -20,7 +20,7 @@ module layout, build and test commands, where its version lives, and how it publ
 - [R-1066 (Pull requests)](https://github.com/SpartanLaboratories/.github/blob/main/CONTRIBUTING.md#pull-requests "1066-T1")
 - [R-1067 (Merge strategy)](https://github.com/SpartanLaboratories/.github/blob/main/CONTRIBUTING.md#merge-strategy "1067-T1")
 - [R-1068 (Code, tests, and documentation)](https://github.com/SpartanLaboratories/.github/blob/main/CONTRIBUTING.md#code-tests-and-documentation "1068-T1")
-- [R-25-P1 (Versioning)](https://github.com/SpartanLaboratories/.github/blob/main/CONTRIBUTING.md#versioning "25-P1-T1")
+- [R-150-P1 (Versioning)](https://github.com/SpartanLaboratories/.github/blob/main/CONTRIBUTING.md#versioning "150-P1-T1")
 - [R-1069 (Deployment environments)](https://github.com/SpartanLaboratories/.github/blob/main/CONTRIBUTING.md#deployment-environments "1069-T1")
 - [R-1070 (Security)](https://github.com/SpartanLaboratories/.github/blob/main/CONTRIBUTING.md#security "1070-T1")
 
@@ -159,7 +159,7 @@ behavior, API, build, or operational workflow changes. The `README.md` follows
 ## Versioning
 
 The version scheme, and how a lettered version is pinned in a dependency graph, are
-[R-25 (Versioning)](https://github.com/SpartanLaboratories/.github/blob/main/policy/version/README.md).
+[R-150 (Versioning)](https://github.com/SpartanLaboratories/.github/blob/main/policy/public-surface/versioning.md).
 
 ## Deployment environments
 
